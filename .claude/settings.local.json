@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\serverTime\\\\backend\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\serverTime\\\\frontend\\\\src\\\\hooks\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\serverTime\\\\frontend\\\\src\\\\components\")",
+      "Bash(find /mnt/d/serverTime -type f | sort)",
+      "Read(//mnt/d/**)"
+    ]
+  }
+}
